@@ -39,6 +39,14 @@
         ['write', '✏️', 'Napisz sam'], ['dictation', '🎧', 'Dyktando Sówki'], ['boss', '👑', 'Wielki sprawdzian']]
     },
     {
+      id: 'FT', grupa: 'Angielski: Free Time', flaga: true, href: 'angielski/wolny-czas.html',
+      key: 'nauka-3a-angielski-wolny-czas-v1', mistrz: ['🏆', 'Mistrzyni Unit 2'],
+      poziomy: [['learn', '📖', 'Poznaj słówka'], ['choose', '🎯', 'Co to znaczy?'], ['catch', '🧺', 'Łap słówka'], ['tiles', '🧩', 'Literkowe klocki'],
+        ['room', '🏠', 'I … / I don’t …'], ['balloons', '🎈', 'Balonowe słuchanie'], ['when', '🌅', 'in the morning … at night'],
+        ['gaps', '🕳️', 'Dziurawe słowa'], ['like', '👍', 'Do you like…?'], ['fly', '🦉', 'Lot Sówki'], ['story', '⏰', 'What time is it?'],
+        ['eaee', '🐑', 'ee czy ea?'], ['build', '🧱', 'Ułóż zdanie'], ['write', '✏️', 'Napisz sam'], ['dictation', '🎧', 'Dyktando Sówki'], ['boss', '👑', 'Wielki sprawdzian']]
+    },
+    {
       id: 'B', grupa: 'Angielski: My Bedroom', flaga: true, href: 'angielski/moj-pokoj.html',
       key: 'nauka-3a-angielski-moj-pokoj-v1', mistrz: ['🏆', 'Mistrzyni Unit 1'],
       poziomy: [['learn', '📖', 'Poznaj słówka'], ['choose', '🎯', 'Co to znaczy?'], ['catch', '🧺', 'Łap słówka'], ['tiles', '🧩', 'Literkowe klocki'],

@@ -25,3 +25,20 @@ Pliki mp3 to wersje nagrań z Wikimedia Commons (wolne licencje).
 - in.mp3 — En-us-in.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-in.ogg
 - on.mp3 — En-us-on.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-on.ogg
 - under.mp3 — En-us-under.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-under.ogg
+- drink.mp3 — En-uk-drink.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-drink.ogg
+- eat.mp3 — En-us-eat.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-eat.ogg
+- sleep.mp3 — En-us-sleep.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-sleep.ogg
+- morning.mp3 — En-uk-morning.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-morning.ogg
+- afternoon.mp3 — En-uk-afternoon.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-afternoon.ogg
+- evening.mp3 — En-uk-evening.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-evening.ogg
+- night.mp3 — En-us-night.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-night.ogg
+- heart.mp3 — En-uk-heart.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-heart.ogg
+- muscles.mp3 — En-us-muscles.ogg, autor: Neskaya, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-muscles.ogg
+- kitchen.mp3 — En-uk-kitchen.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-kitchen.ogg
+- bathroom.mp3 — En-uk-bathroom.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-bathroom.ogg
+- garden.mp3 — En-uk-garden.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-garden.ogg
+- bedroom.mp3 — En-us-bedroom.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-bedroom.ogg
+- sheep.mp3 — En-us-sheep.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-sheep.ogg
+- three.mp3 — En-us-three.ogg, autor: Dvortygirl, licencja: CC BY-SA 3.0, źródło: https://commons.wikimedia.org/wiki/File:En-us-three.ogg
+- cheese.mp3 — En-uk-cheese.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-cheese.ogg
+- please.mp3 — En-uk-please.ogg, autor: Association Shtooka, Judith Franck, licencja: CC BY 3.0 us, źródło: https://commons.wikimedia.org/wiki/File:En-uk-please.ogg
