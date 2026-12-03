@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <style>
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     :root {
       color-scheme: light;
       --ink: #1e1b4b;
@@ -370,7 +371,7 @@
     .float-text { pointer-events: none; font-weight: 900; font-size: 1.3rem; color: var(--good); }
     .float-text span { display: block; animation: rise 0.9s ease forwards; }
     @keyframes rise { to { transform: translateY(-50px); opacity: 0; } }
-    .arena-overlay { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 16px; background: rgba(30, 27, 75, 0.35); }
+    .arena-overlay { position: absolute; inset: 0; z-index: 5; display: grid; place-items: center; padding: 16px; overflow-y: auto; touch-action: pan-y; background: rgba(30, 27, 75, 0.35); }
     .ov-card { background: #fff; border-radius: 22px; padding: 18px; text-align: center; max-width: 320px; box-shadow: 0 16px 40px rgba(30, 27, 75, 0.25); }
     .ov-title { font-size: 1.5rem; font-weight: 900; }
     .ov-card p { font-weight: 700; line-height: 1.45; color: #374151; }
