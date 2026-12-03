@@ -457,7 +457,7 @@
     .act-scene .mark { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font-size: 1.9rem; font-weight: 900; color: #fff; }
     .mark.yes { background: var(--good); }
     .mark.no { background: var(--bad); }
-    .sky { border-radius: 18px; padding: 14px; display: flex; justify-content: center; gap: 22px; font-size: 3.2rem; line-height: 1.1; border: 2px solid var(--line); }
+    .sky-card { border-radius: 18px; padding: 14px; display: flex; justify-content: center; gap: 22px; font-size: 3.2rem; line-height: 1.1; border: 2px solid var(--line); }
     .clock { width: 150px; height: 150px; display: block; margin: 0 auto; }
     .clock.sm { width: 92px; height: 92px; flex: none; margin: 0; }
     .ee-word { font-size: 2.1rem; font-weight: 900; letter-spacing: 0.04em; color: var(--primary-dark); }
@@ -1092,7 +1092,7 @@
     }
     const roomCard = (a, r, yes) => `<div class="act-scene"><span>${a.emoji}</span><span>${r.e}</span><span class="mark ${yes ? 'yes' : 'no'}">${yes ? '✓' : '✗'}</span></div>
       <div class="prompt-sub">${a.pl} • ${r.name}</div>`;
-    const skyCard = (a, tk) => `<div class="sky" style="background:${TIMES[tk].bg}"><span>${TIMES[tk].e}</span><span>${a.emoji}</span></div>`;
+    const skyCard = (a, tk) => `<div class="sky-card" style="background:${TIMES[tk].bg}"><span>${TIMES[tk].e}</span><span>${a.emoji}</span></div>`;
     const likeCard = (L, yes) => `<div class="act-scene"><span>${L.e}</span><span class="mark ${yes ? 'yes' : 'no'}">${yes ? '👍' : '👎'}</span></div>`;
 
     function buildTask(kind) {
